@@ -10,7 +10,7 @@ You're still and always will be the most chaotic, annoying, caring sister EVERRR
 
 You've taught me so much and I am always grateful for it. At the end of the day, You were the one who made my Breakup easier and helped me to Move On and i would appreciate if you could stop saying her name at everything.
 
-I don't have much to say but i would say this that i will always give you the love, the care, you always deserved you ungrateful potato. You are the best pan pan ever. 
+I don't have much to say but i would say this that i will always give you the love, the care, you always deserved you ungrateful potato. 
 
 I bet he couldn't have done anything like this :). But don't worry, if he won't, i will.
 
@@ -24,6 +24,13 @@ Happy birthday you ungrateful potato <3.
 For the best sister by her annoying brother,
 Enjoy your day.
 Om.
+
+And yk wht i always wanted to tell something but wasn't able to,
+
+I was about to block you and disappear from your life,
+Not because I hate you, but because thinking about you hurts now.
+Remembered the day I promised you, i'll always be one text away if you ever need me.
+So, instead of cutting you off, I just took a deep breath and broke my own heart a little more, because no matter how much you hurt me, I still can't be the one to turn my back on you. I still care for you and I always will.
 `;
 document.addEventListener('DOMContentLoaded',()=>{
 const t=document.getElementById('intro-text'),b=document.getElementById('open-btn');
