@@ -1,6 +1,6 @@
 const LETTER=`Shivi,
 
-Okay, so I’m not great at this part. You know I’d usually make a joke and move on, but you deserve the real version, so bear with me. And also don't mind the excessive use of english cs tht's the only language i can express myself in.
+Okay, so I’m not great at this part. You know I’d usually make a joke and move on, but you deserve the real version, so bear with me. And also don't mind the excessive use of english cs tht's the only language i can express myself in. Also it's a bit too long i would love if you read the whole part but if not it's fine ik u got other stuff to do too.
 
 I still remember the day we met for the first time, thanks to Richa Narway. I know ki ab vo vaala bond vo baat nhi rhi but I still care for you the same and I hope you too. WE WILL SORT THINGS OUT ONE DAY.
 
@@ -26,6 +26,8 @@ I know i haven't been the same person you knew since the day I expressed what I 
 So, with a heavy heart, I'll let you go, not because I want to, but because I know I can no longer ask you to stay.
 This doesn't mean that i don't care for you, or that I don't love you, or that we will never talk. It just means that we or "I" personally will never be the same again. Atleast, till you approach me and we talk about it. I know you will, but I just want to say this, I will always be there for you, no matter what. I will always care for you, no matter what. I will always love you, no matter what. And I will always be your annoying brother, no matter what.
 And now when I am at the end of this, I want to say this, I am sorry if I ever said anything wrong or did anything wrong to you. I never wanted to and I never will. I don't know if we'll be in touch from next year but either way i want a promise from you, you will always chase your dreams which you used to tell me about, you will always be happy and you will always be the same chaotic, annoying, caring girl I once knew. And please whatever happened between us, I don't want you to do the same with anyone else, I don't want you to hurt anyone else the way you hurt me. And you exactly know who I mean by anyone else. Because I know that no one can suffer the way I did, and I don't want anyone else to go through that. I know you will never do that, but I just wanted to say this. 
+
+Promise me if I don't win my mental battle, you'll remember me for who I was, and not for what I became. 
 
 12/12 was a good day for the world, whether it noticed or not. 
 
