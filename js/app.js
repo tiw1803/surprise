@@ -29,6 +29,8 @@ And now when I am at the end of this, I want to say this, I am sorry if I ever s
 
 Promise me if I don't win my mental battle, you'll remember me for who I was, and not for what I became. 
 
+btw I noticed when you were having good time with your friends but looked tired and bored with me :)
+
 12/12 was a good day for the world, whether it noticed or not. 
 
 Once again,
